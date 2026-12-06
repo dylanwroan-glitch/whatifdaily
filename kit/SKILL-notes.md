@@ -2,6 +2,7 @@
 name: what-if-video
 description: Make a ~60-second "What if ___ for 5 seconds?" 3D short for TikTok/Reels/Shorts from one premise line: premise check, sourced facts, code-built 3D scene, self-review, render, sound, captions.
 ---
+> **Superseded.** These are the build notes for the old 60-second what-if format, kept for the 3D engine details. For new channel videos follow `studio/README.md`; the old format is paused (see PLAYBOOK.md).
 
 # What-if 3D video
 
