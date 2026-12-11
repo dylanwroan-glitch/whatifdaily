@@ -120,3 +120,6 @@
 - Later on Nov 15 the user approved all three pilots for posting. Scheduled in Metricool for Nov 16 at 10 AM (p2-phone), 2 PM (p3-noir) and 6 PM CT (p1-eiffel narrated re-cut), with YouTube's AI-content flag on because the voices are synthetic. Upload copies passed qc.py; Metricool copied them, so videos/ was cleared. The Pisa claim is on hold and its 10 AM slot went to p2-phone.
 - The user then asked to post them right away, so the three posts moved to 9:16, 9:17 and 9:18 PM CT on Nov 15 (new Metricool ids 429536175, 429536183, 429536187).
 - All three were published at 9:16–9:18 PM CT on Nov 15 (Metricool reports PUBLISHED; links in the table).
+
+### 2026-12-11
+- The owner said: "Please don't post again." Posting is stopped for good: nothing is scheduled in Metricool, the 3-a-day task stays disabled, and PLAYBOOK.md now opens with a do-not-post banner.
